@@ -1,0 +1,28 @@
+# a11y-fixer
+
+> Dependabot for accessibility. a11y-fixer finds WCAG violations in React/JSX,
+> HTML, and Markdown source, fixes them, opens a pull request, and — for teams
+> that need it — warrants and documents ongoing conformance.
+
+a11y-fixer is an open-core company. The deterministic engine, CLI, and MCP
+server are MIT-licensed and free. AI-assisted fixers and the GitHub Action are
+source-available (BSL). A proprietary hosted control plane adds cross-repo
+dashboards, conformance audits (VPAT/ACR), accessibility statements, and
+warranties.
+
+## Handbook
+- [About](./company/about.md): what we do and why.
+- [Communication](./company/communication.md): how we work together.
+- [Product Roadmap](./company/product-roadmap.md): direction (TODO).
+- [Values](./company/values.md): how we operate.
+
+## Operating procedures
+- [Policies](./sops/policies.md)
+- [Tools](./sops/tools.md)
+- [Spending](./sops/spending.md)
+- [Goal setting](./sops/goal-setting.md)
+
+## Company
+- [Roles](./departments/roles.md)
+- [Onboarding](./departments/onboarding.md)
+- Charter & values: https://github.com/a11y-fixer/charter
